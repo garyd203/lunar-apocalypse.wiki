@@ -15,3 +15,4 @@
 # Due Diligence
 
 * understand existing selenium grid architecture
+* what functionality is available from other 3rd party WebDriver pools? How free are they?
