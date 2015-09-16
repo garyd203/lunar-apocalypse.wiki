@@ -5,6 +5,7 @@
 * Difficulty/ambiguity configuring selenium grid nodes
 * Difficulty managing selenium grid on MS Windows
 * Java tracebacks when calling remote webdriver
+* Behaviour of remote webdriver depends on version of selenium library installed for selenium grid. There shouldn't be any connection there!
 
 # Potential Tasks
 
