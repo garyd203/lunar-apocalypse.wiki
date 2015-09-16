@@ -24,4 +24,16 @@ Just a brain dump of things that may or may not be any good
 * new system to create a session, independent of webdriver API. redirect to communicate directly with the real remote webdriver instance.
 * new port per live session/ segregate by ports
 * want to monitor traffic - standard firewall implementation to spy on traffic for live sessions
+* Completely decentralised service. One instance per machine. Decentralised network topology (no central node), automatically re-balanced when necessary
+* Use DB for definitive storage. Dump some crucial config out to a read-only file for information purposes only (easier to read than a DB). ?
 
+Automate as much configuration as possible.
+* Connection to other instances, and coordination with them,  exchange of state, etc 
+* finding installed and supported browsers on machine, downloading new driver's as necessary.
+* Sensible defaults for browser configuration .
+* managing load on machine - number of browsers, etc
+* store state and cached config for fast initialisation on next startup
+
+What is the value add compared to selenium?
+* reliable and robust 
+* Ease of use. Low configuration
