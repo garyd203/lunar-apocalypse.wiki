@@ -19,4 +19,9 @@ A fault-tolerant easy-to-use implementation of a WebDriver pool.
 * WebDriver spec (intermediary nodes)
 
 ## Architecture Ideas
-Just a brain dump of things that may or may not be good
+Just a brain dump of things that may or may not be any good
+
+* new system to create a session, independent of webdriver API. redirect to communicate directly with the real remote webdriver instance.
+* new port per live session/ segregate by ports
+* want to monitor traffic - standard firewall implementation to spy on traffic for live sessions
+
