@@ -35,5 +35,7 @@ Automate as much configuration as possible.
 * store state and cached config for fast initialisation on next startup
 
 What is the value add compared to selenium?
-* reliable and robust 
+* Increased reliability and robustness
 * Ease of use. Low configuration
+* Decouple pool API/implementation from WebDriver API
+* A new implementation with a different approach to see if it provides  abetter outcome.
