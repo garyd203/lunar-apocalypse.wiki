@@ -39,3 +39,12 @@ What is the value add compared to selenium?
 * Ease of use. Low configuration
 * Decouple pool API/implementation from WebDriver API
 * A new implementation with a different approach to see if it provides  abetter outcome.
+
+## Technology
+
+* Language: Python **3**
+* unit tests and integration tests
+* test runner: py.test? attest??
+* Twisted?
+* basic message queue for inter-node communication?
+* in-memory db: sqlite/mongo/etc. must be transactional, relational
