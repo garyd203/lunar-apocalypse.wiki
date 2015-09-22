@@ -8,7 +8,7 @@ What is the value add compared to Selenium Grid?
 * Increased reliability and robustness
 * Ease of use. Low configuration required (due to sensible defaults + automatically determined configuration)
 * Decouple pool API/implementation from WebDriver API
-* Try a different approach and a new from-scratch implementation to see if it provides a better outcome.
+* Try a different approach and an independent implementation to see if it provides a better outcome.
 
 # Terminology
 
