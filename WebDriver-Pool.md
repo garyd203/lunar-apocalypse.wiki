@@ -1,10 +1,8 @@
-# New WebDriver Pool
-
-## Goal
+# Goal
 
 A fault-tolerant easy-to-use implementation of a WebDriver pool.
 
-## Rationale
+# Rationale
 
 What is the value add compared to Selenium Grid?
 * Increased reliability and robustness
@@ -12,7 +10,7 @@ What is the value add compared to Selenium Grid?
 * Decouple pool API/implementation from WebDriver API
 * Try a different approach and a new from-scratch implementation to see if it provides a better outcome.
 
-## Requirements
+# Requirements
 
 * Comprehensive API for reporting session state
 * New API for creating webdriver sessions (adapt the relevant parts of WebDriver, or just start from scratch?). problems with existing API include
@@ -29,12 +27,12 @@ What is the value add compared to Selenium Grid?
 * Monitor all traffic?
 * Closely monitor browser processes and respond quickly
 
-## Existing Resources
+# Existing Resources
 
 * Selenium Grid
 * WebDriver spec (intermediary nodes)
 
-## Architecture Ideas
+# Architecture Ideas
 Just a brain dump of things that may or may not be any good
 
 * new system to create a session, independent of webdriver API. redirect to communicate directly with the real remote webdriver instance.
@@ -67,7 +65,7 @@ Characteristics of the network of nodes
 * Firewalls. ugh!
 * Beware - this kind of thing looks fun, and kinda useful,m but is a strong distraction from the core goal.
 
-## Technology
+# Technology
 
 * Language: Python **3**
 * unit tests and integration tests
