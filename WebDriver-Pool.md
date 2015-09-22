@@ -10,6 +10,14 @@ What is the value add compared to Selenium Grid?
 * Decouple pool API/implementation from WebDriver API
 * Try a different approach and a new from-scratch implementation to see if it provides a better outcome.
 
+# Terminology
+
+* WebDriver: See the [W3C WebDriver specification](http://www.w3.org/TR/webdriver/)
+* WebDriver Session: A WebDriver session representing a live browser instance implementing some version of the WebDriver protocol.
+* Pool Session: A wrapper around a WebDriver Session, with additional metadata and management information.
+* Pool Node: A service on a specific machine.
+* Pool: A collection of at least one Pool Node that are connected. 
+
 # Requirements
 
 * Comprehensive API for reporting session state
