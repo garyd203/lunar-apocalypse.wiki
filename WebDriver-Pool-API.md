@@ -1,7 +1,9 @@
 # Functionality Required
 
 Pool Sessions
-* Create new WebDriver Session
+* Create new WebDriver Session. Params
+    - browser type
+    - browser version
     - classic Selenium options, [document the known ones, but feel free to just pass them through to WebDriver?].
     - only allow session to be created on this node.
 * Get info on a specific Pool/WebDriver Session
