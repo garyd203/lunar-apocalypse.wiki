@@ -12,7 +12,7 @@
 * salt/ansible/etc. scripts for creating a selenium grid hub and node
 * pre-canned scripts for integration with log watcher (is this trivial?)
 * new frontends for grid management/state
-* [[fresh implementation of a WebDriver intermediary node|New-WebDriver-Pool]] in Python. Consider a new architecture (eg. contact hub to get webdriver session, then  contact browser directly thereafter. WebDriver sessions continue to be managed explicitly, with idle sessions cleaned up magically)
+* [[fresh implementation of a WebDriver intermediary node|WebDriver-Pool]] in Python. Consider a new architecture (eg. contact hub to get webdriver session, then  contact browser directly thereafter. WebDriver sessions continue to be managed explicitly, with idle sessions cleaned up magically)
 
 # Due Diligence
 
